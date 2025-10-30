@@ -1,0 +1,171 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100dvh;
+}
+
+
+/* Contenue de la page d'accueil */
+
+.home-content {
+  height: 100%;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Section SideBar */
+
+.offcanvas-body {
+  background-color: #918365 !important;
+  color: #ffffff !important;
+  box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+
+#sidebar {
+  height: 100%;
+  background-color: #918365 !important;
+  color: #ffffff !important;
+  position: fixed;
+}
+
+.offcanvas.show:not(.hiding), .offcanvas.showing {
+  width: 250px !important;
+}
+
+.nav-link.link-body-emphasis {
+  color: #ffffff !important;
+  margin-bottom: 15px;
+}
+
+.nav-link.link-body-emphasis:hover {
+  background-color: #fff;
+  color: #cc9552 !important;
+  font-weight: bold;
+}
+
+.nav-link.active {
+  background-color: #ffffff !important;
+  color: #cc9552 !important;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.login-button {
+  background-color: none !important;
+  border: 1px solid #cc9552 !important;
+  color: #cc9552 !important;
+}
+
+.login-button:hover {
+  background-color: #cc9552 !important;
+  border: 1px solid #cc9552 !important;
+  color: #FFFFFF !important;
+}
+
+/* Section avec les images et ... */
+
+.autres {
+    height: 100%;
+    width: 100%;
+    margin-left: 250px !important;
+    margin-right: 0 !important;
+}
+
+
+/* La barre de recherche */
+
+.search-input {
+    align-self: center !important;
+}
+
+/* Présentation de l'hôtel */
+
+#presentation {
+  color: #cc9552 !important;
+  opacity: 0.8;
+}
+
+/* Les chambres */
+
+.titre-chambre {
+  color: #cc9552 !important;
+}
+
+.btn-consulter {
+  color: #FFFFFF !important;
+  background-color: #cc9552 !important;
+}
+
+.btn-consulter:hover {
+  background-color: #918365 !important;
+}
+
+
+
+/* Partie responsive */
+@media (max-width: 768px) {
+
+  /* Styles pour une largeur inférieur à 768px */
+  .autres {
+    margin-left: 0 !important;
+  }
+}
+@media (min-width: 767px) and (max-width: 768px) {
+  /* Styles pour une largeur exacte de 768px */
+  .autres {
+    margin-left: 0 !important;
+  }
+}
+@media (min-width:768px) {
+  .autres {
+    margin-left: 250px !important;
+  }
+}
+
+
+.logout-button {
+  background-color: #de8d2a !important;
+  border: 1px solid #cc9552 !important;
+  color: #FFFFFF !important;
+}
+
+.logout-button:hover {
+  background-color: #cc9552 !important;
+  border: 1px solid #de8d2a !important;
+}
+
+
+
+/* PAGE D'ACCUEIL CLIENT */
+
+.accueil-client {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Table de réservations, Offres et promotions et notification */
+.table-reservation, .promotions, .notification {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+}
+
+.table-reservation {
+  flex-shrink: 0;
+  overflow: scroll;
+}
+
+.scroller {
+  overflow-y: hidden;
+  scrollbar-width: thin;
+}
+
+/* Couleur tableau */
+.table-striped>tbody>tr:nth-of-type(odd)>* {
+  background-color: #cc9552;
+}
